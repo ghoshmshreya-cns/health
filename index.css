@@ -1,0 +1,110 @@
+.back {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)),
+        url(images/Rectangle.png);
+    height: 750px;
+    position: relative;
+    z-index: 1;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.back:before {
+    content: "";
+    height: 750px;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0.5;
+    background-size: cover;
+    position: absolute;
+    z-index: 2;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+
+header {
+    height: 80px;
+    position: relative;
+    z-index: 3;
+}
+
+.nav-link:hover {
+    color: aquamarine !important;
+}
+
+
+
+#one .left,
+#one .right {
+    z-index: 3;
+    margin: 20px;
+}
+
+
+#two {
+    margin-top: 20px;
+    background-color: #7B8CB2;
+}
+
+
+@media screen and (max-width:250px) {
+    #one .left p {
+        font-size: 10px !important;
+    }
+}
+
+
+
+
+#three {
+    margin-top: 20px;
+}
+
+#three .left1 img {
+    max-width: 100%;
+    height: auto;
+}
+
+#four {
+    margin-top: 20px;
+}
+
+#five {
+    margin-top: 20px;
+}
+
+
+#five .progress {
+    height: 8px;
+}
+
+
+#six {
+    margin-top: 10px;
+}
+
+#seven{
+    margin-top: 20px;
+    background-color: #ECF4FF;
+}
+
+footer{
+    margin-top: 10px;
+    background-color: #A5B1CB;
+    padding: 20px;
+}
+
+#nine{
+    margin-top: 10px;
+}
+
+#ten{
+    margin-top: 10px;
+    background-color: #A5B1CB;
+    padding: 20px;
+}
